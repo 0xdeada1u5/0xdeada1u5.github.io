@@ -34,6 +34,11 @@ links = [ { url="https://www.linkedin.com/in/anna-makridou", icon="fab fa-linked
 [[extra.team_members]]
 name = "mihokar"
 image = "/img/members/mihokar.jpg"
+links = [ { url="https://www.linkedin.com/in/mihalis-karapiperakis/", icon="fab fa-linkedin" }, { url="https://github.com/Mihaliskar", icon="fab fa-github" } ]
+
+[[extra.team_members]]
+name = "pagwtos"
+image = "/img/members/pagwtos.png"
 
 [[extra.team_members]]
 name = "7A24"
