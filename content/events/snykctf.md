@@ -4,7 +4,7 @@ date = 2026-02-13
 
 [extra]
 summary = "Snyk CTF 2026 @ CSD"
-image = "https://ctf.snyk.io/favicon.ico"
+image = "/img/posts/snykctf/logo.svg"
 +++
 
 

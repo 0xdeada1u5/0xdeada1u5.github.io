@@ -4,7 +4,7 @@ date = 2025-12-13
 
 [extra]
 summary = "Δύο θέσεις στο βάθρο για το Πανεπιστήμιο Κρήτης με τους TravellersUOC και την ομάδα Δαίδαλος."
-image = "/img/posts/huh25/four-participants.webp"
+image = "/img/posts/huh24/icon.webp"
 +++
 
 Οι **TravellersUOC** τερμάτισαν **δεύτεροι** και η ομάδα **Δαίδαλος (0xdeada1u5)** πήρε την **τρίτη θέση** στο Hellenic University Hack 2025. Στον διαγωνισμό της 13ης Δεκεμβρίου συμμετείχαν συνολικά 103 ομάδες που εκπροσώπησαν 14 ελληνικά πανεπιστήμια.
